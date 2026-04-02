@@ -47,7 +47,7 @@ export default function LandingPage() {
               { text: "Получить консультацию", href: "#contact" },
               { text: "Проанализировать бизнес", href: "#contact" }
             ]}
-            imageSrc="http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893449.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893449.jpg?_wi=1"
             mediaAnimation="slide-up"
             avatars={[
               { src: "http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893449.jpg", alt: "User 1" },
@@ -145,7 +145,7 @@ export default function LandingPage() {
             description="Запишитесь на бесплатную консультацию. Разберем ваши процессы и расскажем, где именно вы теряете деньги и как это исправить."
             mediaAnimation="slide-up"
             buttonText="Получить консультацию"
-            imageSrc="http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893449.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/future-visions-business-technology-concept_23-2151893449.jpg?_wi=2"
           />
         </div>
 
